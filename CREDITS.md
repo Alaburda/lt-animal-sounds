@@ -1,0 +1,36 @@
+# Credits / Šaltiniai
+
+All recordings come from Wikimedia Commons and are used unchanged (MP3 versions made by Wikimedia from the original files).
+The page may fade a clip out after ~30 s; the files themselves are not edited.
+
+| Gyvūnas | Failas | Autorius | Licencija | Įrašyta |
+|---|---|---|---|---|
+| Baltasis gandras (White stork) | [Ciconia ciconia bill-clattering.ogg](https://commons.wikimedia.org/wiki/File:Ciconia_ciconia_bill-clattering.ogg) | felix.blume | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | Pietų Prancūzija, 2011 |
+| Griežlė (Corncrake) | [Crex crex.ogg](https://commons.wikimedia.org/wiki/File:Crex_crex.ogg) | Hannu | [Public domain](https://creativecommons.org/publicdomain/mark/1.0/) | Lahemos nacionalinis parkas, Estija, 2009 |
+| Lakštingala (Thrush nightingale) | [Luscinia luscinia.ogg](https://commons.wikimedia.org/wiki/File:Luscinia_luscinia.ogg) | Oona Räisänen (Mysid) | [Public domain](https://creativecommons.org/publicdomain/mark/1.0/) | Pietų Suomija, 2008 |
+| Paprastoji gegutė (Common cuckoo) | [Cuculus canorus - Common Cuckoo XC552150.mp3](https://commons.wikimedia.org/wiki/File:Cuculus_canorus_-_Common_Cuckoo_XC552150.mp3) | Tommy Andriollo | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | Gampelen, Šveicarija, 2020 |
+| Pilkoji gervė (Common crane) | [Gus grus shouting in the Teufelsbruch swamp (Berlin-Spandau) 01.ogg](https://commons.wikimedia.org/wiki/File:Gus_grus_shouting_in_the_Teufelsbruch_swamp_(Berlin-Spandau)_01.ogg) | Leonhard Lenz | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | Spandau miškas, Berlynas, Vokietija, 2018 |
+| Didysis baublys (Eurasian bittern) | [Botaurus stellaris - Eurasian Bittern XC431823.mp3](https://commons.wikimedia.org/wiki/File:Botaurus_stellaris_-_Eurasian_Bittern_XC431823.mp3) | Joost van Bruggen | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | Arnhemas, Nyderlandai, 2018 |
+| Tetervinas (Black grouse) | [Black grouse - rolling sounds.ogg](https://commons.wikimedia.org/wiki/File:Black_grouse_-_rolling_sounds.ogg) | Carl Steinbeißer | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | Šiaurės Alpės, 2022 |
+| Dirvinis vieversys (Eurasian skylark) | [Alauda arvensis - Eurasian Skylark XC484052.mp3](https://commons.wikimedia.org/wiki/File:Alauda_arvensis_-_Eurasian_Skylark_XC484052.mp3) | Marie-Lan Taÿ Pamart | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | Omerville, Prancūzija, 2019 |
+| Juodoji meleta (Black woodpecker) | [Dryocopus martius - Black Woodpecker XC538300.mp3](https://commons.wikimedia.org/wiki/File:Dryocopus_martius_-_Black_Woodpecker_XC538300.mp3) | Benoît Van Hecke | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | Béruges, Prancūzija, 2020 |
+| Volungė (Eurasian golden oriole) | [Oriolus oriolus - Eurasian Golden Oriole XC563031.mp3](https://commons.wikimedia.org/wiki/File:Oriolus_oriolus_-_Eurasian_Golden_Oriole_XC563031.mp3) | Nikita Panfilov | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | Domodedovas, Rusija, 2019 |
+| Naminė pelėda (Tawny owl) | [Strix aluco - Tawny Owl XC603209.mp3](https://commons.wikimedia.org/wiki/File:Strix_aluco_-_Tawny_Owl_XC603209.mp3) | Benoît Van Hecke | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | Fontaine-le-Comte, Prancūzija, 2020 |
+| Didysis apuokas (Eurasian eagle-owl) | [Bubo bubo - Eurasian Eagle-Owl XC461330.mp3](https://commons.wikimedia.org/wiki/File:Bubo_bubo_-_Eurasian_Eagle-Owl_XC461330.mp3) | Mirko Tomasi | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | Varesė, Italija, 2019 |
+| Didysis kormoranas (Great cormorant) | [Cormorán grande (Phalacrocorax carbo).mp3](https://commons.wikimedia.org/wiki/File:Cormor%C3%A1n_grande_(Phalacrocorax_carbo).mp3) | Sonothèque ADVL | [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en) | nenurodyta, 2025 |
+| Sidabrinis kiras (European herring gull) | [XC707075 - European Herring Gull - Larus argentatus.mp3](https://commons.wikimedia.org/wiki/File:XC707075_-_European_Herring_Gull_-_Larus_argentatus.mp3) | Sonothèque ADVL | [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en) | Carolles, Normandija, Prancūzija, 2021 |
+| Vilkas (Grey wolf) | [Wolf howls.ogg](https://commons.wikimedia.org/wiki/File:Wolf_howls.ogg) | U.S. Fish and Wildlife Service | [Public domain](https://creativecommons.org/publicdomain/mark/1.0/) | JAV |
+| Taurusis elnias (Red deer) | [Red Deer (Cervus elaphus) (W1CDR0001424 BD3).ogg](https://commons.wikimedia.org/wiki/File:Red_Deer_(Cervus_elaphus)_(W1CDR0001424_BD3).ogg) | Lawrence Shove (įrašas), British Library | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | Jungtinė Karalystė, 1963 m. |
+| Briedis (Elk (moose)) | [Moose mate.ogg](https://commons.wikimedia.org/wiki/File:Moose_mate.ogg) | Bwells | [Public domain](https://creativecommons.org/publicdomain/mark/1.0/) | nenurodyta, 2010 |
+| Rudoji lapė (Red fox) | [Bellender Fuchs.ogg](https://commons.wikimedia.org/wiki/File:Bellender_Fuchs.ogg) | Jugrü | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | nenurodyta, 2013 |
+| Stirna (Roe deer) | [Male roe deer growl.ogg](https://commons.wikimedia.org/wiki/File:Male_roe_deer_growl.ogg) | 1bumer | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | nenurodyta, 2015 |
+| Raudonpilvė kūmutė (European fire-bellied toad) | [Bombina bombina call.ogg](https://commons.wikimedia.org/wiki/File:Bombina_bombina_call.ogg) | Jakob Jilg | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) | Eberswalde, Vokietija, 2021 |
+| Smailiasnukė varlė (Moor frog) | [14 heikikker individu Rana arvalis individual.wav](https://commons.wikimedia.org/wiki/File:14_heikikker_individu_Rana_arvalis_individual.wav) | Baudewijn Odé | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | Garderen, Nyderlandai, 2003 |
+| Nendrinė rupūžė (Natterjack toad) | [Epidalea calamita.ogg](https://commons.wikimedia.org/wiki/File:Epidalea_calamita.ogg) | DaddyCell | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | nenurodyta, 2021 |
+| Medvarlė (European tree frog) | [XN Hyla arborea 01.ogg](https://commons.wikimedia.org/wiki/File:XN_Hyla_arborea_01.ogg) | XN | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | nenurodyta, 2012 |
+| Lauko svirplys (Field cricket) | [Gryllus campestris - sound.ogg](https://commons.wikimedia.org/wiki/File:Gryllus_campestris_-_sound.ogg) | Baudewijn Odé | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | nenurodyta |
+| Žaliasis žiogas (Great green bush-cricket) | [Tettigonia viridissima - sound.ogg](https://commons.wikimedia.org/wiki/File:Tettigonia_viridissima_-_sound.ogg) | Baudewijn Odé | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | nenurodyta |
+| Paprastasis kurklys (European mole cricket) | [Gryllotalpa gryllotalpa - sound.ogg](https://commons.wikimedia.org/wiki/File:Gryllotalpa_gryllotalpa_-_sound.ogg) | Baudewijn Odé | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | nenurodyta |
+
+Map tiles and protected-area outlines: © OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright).
+Map library: Leaflet (BSD-2-Clause).

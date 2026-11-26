@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="lt">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lietuvos gamtos garsai</title>
+  <meta name="description" content="Lietuvos paukščių, žinduolių, varliagyvių ir vabzdžių balsai ir jų buveinės žemėlapyje.">
+  <meta name="color-scheme" content="light dark">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+  <link rel="stylesheet" href="style.css"></head>
+<body>
+  <header class="top">
+    <h1>Lietuvos gamtos garsai</h1>
+    <p class="lede">Paspauskite gyvūno kortelę: išgirsite tikrą jo balso įrašą, o žemėlapyje bus paryškintos saugomos teritorijos su jam tinkamomis buveinėmis.</p>
+  </header>
+
+  <main class="layout">
+    <section class="map-pane" aria-label="Žemėlapis">
+      <div id="map" role="region" aria-label="Lietuvos saugomų teritorijų žemėlapis"></div>
+      <ul class="legend" id="legend" aria-label="Buveinių spalvos"></ul>
+      <details class="map-note">
+        <summary>Tai ne paplitimo žemėlapis – kaip jį skaityti?</summary>
+        <p>Žemėlapyje – 16 saugomų teritorijų ribos (OpenStreetMap). Dauguma šių gyvūnų gyvena visoje Lietuvoje, kur tik yra tinkama buveinė, ne tik parkuose. Pasirinkus gyvūną, paryškinamos teritorijos, kuriose yra jo buveinių tipų; ryškiu kontūru – vietos, kuriomis rūšis ypač garsėja. Paspaudę teritoriją, pamatysite, kokie gyvūnai joje gali gyventi.</p>
+      </details>
+    </section>
+
+    <section class="cards-pane" aria-label="Gyvūnai">
+      <div class="filters">
+        <div class="chips" id="habitat-chips" role="group" aria-label="Buveinė"></div>
+        <div class="chips" id="group-chips" role="group" aria-label="Gyvūnų grupė"></div>
+      </div>
+      <p class="now" id="now" aria-live="polite"></p>
+      <ul class="cards" id="cards"></ul>
+    </section>
+  </main>
+
+  <section class="about" id="apie">
+    <h2>Apie duomenis</h2>
+    <ul>
+      <li><strong>Įrašai</strong> – laisvų licencijų garso failai iš <a href="https://commons.wikimedia.org/">Wikimedia Commons</a> (dalis jų iš <a href="https://xeno-canto.org/">xeno-canto</a>). Dauguma įrašyti ne Lietuvoje – kiekvienoje kortelėje nurodyta, kur. Ilgi įrašai po ~30 s nutildomi.</li>
+      <li><strong>Saugomų teritorijų ribos</strong> – <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> duomenys, supaprastinti (~150 m tikslumu). Tikslias ribas skelbia <a href="https://vstt.lrv.lt/">Valstybinė saugomų teritorijų tarnyba</a>.</li>
+      <li><strong>Buveinių priskyrimas</strong> teritorijoms ir gyvūnams – apytikslis, sudarytas ranka pagal bendrą rūšių ekologiją, ne pagal stebėjimų duomenis.</li>
+      <li>Nerasta laisvos licencijos įrašų: meldinės nendrinukės, bebro, šerno, pilkojo ruonio.</li>
+    </ul>
+  </section>
+
+  <section class="credits" id="saltiniai">
+    <h2>Įrašų autoriai ir licencijos</h2>
+    <p>Failai naudojami nepakeisti (MP3 versijas sugeneravo Wikimedia). CC BY ir CC BY-SA licencijos reikalauja nurodyti autorių – jie išvardyti čia.</p>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Gyvūnas</th><th>Įrašas</th><th>Autorius</th><th>Licencija</th></tr></thead>
+        <tbody id="credits"></tbody>
+      </table>
+    </div>
+    <p class="small">Žemėlapio pagrindas ir teritorijų ribos © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> bendraautoriai, ODbL. Žemėlapio biblioteka <a href="https://leafletjs.com/">Leaflet</a>.</p>
+  </section>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+  <script src="data/animals.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
